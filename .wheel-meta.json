@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1080,
+  "structure": "umbrella",
+  "slug": "toowoombaseo-159",
+  "project": "seo-services-toowoomba-faq-6277a6c3594f079798c34c2a79560b8aa909",
+  "parent_t1_ref": "toowoombaseo-013",
+  "node_role": "buffer",
+  "money_target": "toowoombaseo.com.au",
+  "primary_kw": "seo services toowoomba faq",
+  "intended_url": "https://aumedia.neocities.org/seo-services-toowoomba-faq-6277a6c3594f079798c34c2a79560b8aa909/",
+  "tier": "T2",
+  "writeback_nonce": "27a78423fe917399",
+  "links": [
+    {
+      "target_url": "https://s3.ap-southeast-2.amazonaws.com/toowoombaseo-013/seo-services-toowoomba.html",
+      "anchor": "this seo services toowoomba resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
